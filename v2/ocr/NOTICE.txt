@@ -1,0 +1,4 @@
+The files in this folder read numbers that a plan prints as a picture. They are served from the app's own origin and fetched only when a page needs them.
+
+worker.min.js, tesseract-core-simd-lstm.js, tesseract-core-simd-lstm.wasm: tesseract.js and tesseract.js-core (Apache License 2.0), builds of the Tesseract OCR engine (Apache License 2.0).
+eng.traineddata.gz: English language data of the Tesseract project (tessdata, Apache License 2.0).
